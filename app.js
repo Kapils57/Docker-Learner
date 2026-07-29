@@ -2,13 +2,14 @@ import express from 'express';
 const app = express();
 import ErrorHandler from "./middleware/ErrorHandler.js";
 import cors from 'cors';
+import cookieParser from 'cookie-parser';
 
 
 
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-    
+app.use(cookieParser());
     
     
 app.use(cors({
